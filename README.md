@@ -1,8 +1,8 @@
 ﻿# my-first-repo
 
-Wellcome to my first GitHub repository!
+Welcome to my first GitHub repository!
 
-This project is a place to lern Git and GitHub workflows.
+This project is a place to learn Git and GitHub workflows.
 
 ## Getting Started
 
